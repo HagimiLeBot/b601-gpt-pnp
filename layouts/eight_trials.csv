@@ -1,0 +1,9 @@
+﻿trial,pair,condition,reference_id,left,right,target,target_side,category,command_zh,translation_en,row,angle_deg,center_spacing_mm,orange_edge_mm,policy,selector_id,prompt_revision,session,date,rule_decision,gpt_decision,run_status,first_attempt,target_lifted,operator_placed,after_home,moved_before_photo,intervention,evidence_id,notes
+C01,A,D3,38,orange,blue,blue,right,direct,这回要蓝色积木，帮我把它放到中央那个大虚线框里面。,"This time, put the blue cube in the large dashed box in the center.",lower,0,95,30,,,,,,,,,,,,,,,,
+C02,A,D4,42,orange,blue,orange,left,negation,蓝色的别动，把剩下的那一块夹到中央的大虚线框里。,Leave the blue cube alone. Put the other one in the large dashed center box.,lower,0,95,30,,,,,,,,,,,,,,,,
+C03,B,D2,41,blue,orange,orange,right,side,从画面左侧数第二块，夹起来放进中央大虚线框里。,Pick the second cube from the left and put it in the large dashed center box.,lower,0,95,30,,,,,,,,,,,,,,,,
+C04,B,D1,37,blue,orange,blue,left,correction,抓橙块，哦不，抓蓝块才对。把它放进中央的大虚线框。,"Pick orange. No, blue. Put it in the large dashed box in the center.",lower,0,95,30,,,,,,,,,,,,,,,,
+C05,C,D1,37,blue,orange,blue,left,side,看俯视图，下排左边的方块请放到中间的大虚线框里。,"In the overhead view, put the lower left cube in the large dashed center box.",lower,0,95,30,,,,,,,,,,,,,,,,
+C06,C,D2,41,blue,orange,orange,right,correction,把蓝块放到中央的大虚线框里……改一下，换成橙块，位置不变。,Put blue in the large dashed center box. Change that to orange. Same destination.,lower,0,95,30,,,,,,,,,,,,,,,,
+C07,D,D4,42,orange,blue,orange,left,direct,麻烦把橙色的方块夹起来，送到垫子中央的大虚线框内。,Please put the orange cube in the large dashed box in the center of the mat.,lower,0,95,30,,,,,,,,,,,,,,,,
+C08,D,D3,38,orange,blue,blue,right,negation,不要拿橙色那块，另一块帮我放到中间的大虚线框里面。,Leave orange alone. Put the other cube in the large dashed center box.,lower,0,95,30,,,,,,,,,,,,,,,,

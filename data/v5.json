@@ -1,0 +1,165 @@
+{
+  "source_sha256": "646488eb3878ab5edd85c6fec6a7b6fe02944e3c8f00d28184966ecb9c1eef50",
+  "rows": [
+    {
+      "policy": "ACT",
+      "case_id": "C01",
+      "target": "blue",
+      "left": "orange",
+      "right": "blue",
+      "first_choice": "blue",
+      "placed": false,
+      "visibility_exception": false
+    },
+    {
+      "policy": "ACT",
+      "case_id": "C02",
+      "target": "orange",
+      "left": "orange",
+      "right": "blue",
+      "first_choice": "blue",
+      "placed": false,
+      "visibility_exception": false
+    },
+    {
+      "policy": "ACT",
+      "case_id": "C03",
+      "target": "orange",
+      "left": "blue",
+      "right": "orange",
+      "first_choice": "blue",
+      "placed": false,
+      "visibility_exception": false
+    },
+    {
+      "policy": "ACT",
+      "case_id": "C04",
+      "target": "blue",
+      "left": "blue",
+      "right": "orange",
+      "first_choice": "blue",
+      "placed": true,
+      "visibility_exception": false
+    },
+    {
+      "policy": "ACT",
+      "case_id": "C05",
+      "target": "blue",
+      "left": "blue",
+      "right": "orange",
+      "first_choice": "orange",
+      "placed": false,
+      "visibility_exception": false
+    },
+    {
+      "policy": "ACT",
+      "case_id": "C06",
+      "target": "orange",
+      "left": "blue",
+      "right": "orange",
+      "first_choice": "blue",
+      "placed": false,
+      "visibility_exception": false
+    },
+    {
+      "policy": "ACT",
+      "case_id": "C07",
+      "target": "orange",
+      "left": "orange",
+      "right": "blue",
+      "first_choice": "blue",
+      "placed": false,
+      "visibility_exception": false
+    },
+    {
+      "policy": "ACT",
+      "case_id": "C08",
+      "target": "blue",
+      "left": "orange",
+      "right": "blue",
+      "first_choice": "unclear",
+      "placed": true,
+      "visibility_exception": false
+    },
+    {
+      "policy": "SmolVLA",
+      "case_id": "C01",
+      "target": "blue",
+      "left": "orange",
+      "right": "blue",
+      "first_choice": "blue",
+      "placed": false,
+      "visibility_exception": false
+    },
+    {
+      "policy": "SmolVLA",
+      "case_id": "C02",
+      "target": "orange",
+      "left": "orange",
+      "right": "blue",
+      "first_choice": "blue",
+      "placed": false,
+      "visibility_exception": false
+    },
+    {
+      "policy": "SmolVLA",
+      "case_id": "C03",
+      "target": "orange",
+      "left": "blue",
+      "right": "orange",
+      "first_choice": "orange",
+      "placed": false,
+      "visibility_exception": false
+    },
+    {
+      "policy": "SmolVLA",
+      "case_id": "C04",
+      "target": "blue",
+      "left": "blue",
+      "right": "orange",
+      "first_choice": "blue",
+      "placed": false,
+      "visibility_exception": false
+    },
+    {
+      "policy": "SmolVLA",
+      "case_id": "C05",
+      "target": "blue",
+      "left": "blue",
+      "right": "orange",
+      "first_choice": "orange",
+      "placed": true,
+      "visibility_exception": false
+    },
+    {
+      "policy": "SmolVLA",
+      "case_id": "C06",
+      "target": "orange",
+      "left": "blue",
+      "right": "orange",
+      "first_choice": "blue",
+      "placed": true,
+      "visibility_exception": false
+    },
+    {
+      "policy": "SmolVLA",
+      "case_id": "C07",
+      "target": "orange",
+      "left": "orange",
+      "right": "blue",
+      "first_choice": "blue",
+      "placed": false,
+      "visibility_exception": false
+    },
+    {
+      "policy": "SmolVLA",
+      "case_id": "C08",
+      "target": "blue",
+      "left": "orange",
+      "right": "blue",
+      "first_choice": "blue",
+      "placed": true,
+      "visibility_exception": true
+    }
+  ]
+}

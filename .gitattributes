@@ -1,0 +1,8 @@
+# Preserve the file hashes verified by tools/verify_snapshot.py on every platform.
+* text=auto eol=lf
+*.csv -text whitespace=cr-at-eol
+*.docx binary
+*.pdf binary
+
+*.png binary
+*.jpg binary

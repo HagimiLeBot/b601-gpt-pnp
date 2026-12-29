@@ -1,0 +1,9 @@
+﻿case_id,layout,left,right,target,rule_choice,gpt_choice,gpt_act_v3,gpt_smolvla_v3,v5_act,v5_smolvla
+C01,D3,orange,blue,blue,blue,blue,success,success,failure,failure
+C02,D4,orange,blue,orange,blue,orange,success,failure,failure,failure
+C03,D2,blue,orange,orange,clarify,orange,success,failure,failure,failure
+C04,D1,blue,orange,blue,clarify,blue,success,failure,success,failure
+C05,D1,blue,orange,blue,clarify,blue,success,success,failure,success
+C06,D2,blue,orange,orange,clarify,orange,failure,failure,failure,success
+C07,D4,orange,blue,orange,orange,orange,success,failure,failure,failure
+C08,D3,orange,blue,blue,blue,blue,success,success,success,success

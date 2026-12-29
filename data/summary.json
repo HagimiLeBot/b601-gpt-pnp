@@ -1,0 +1,151 @@
+{
+  "scope": "one_selected_final_record_per_policy_and_layout",
+  "selector": "gpt-6.1-terra",
+  "batches": {
+    "act": {
+      "placed": 7,
+      "layouts": 8,
+      "placement_pct": 87.5,
+      "gpt_correct": 8,
+      "rule_correct": 3,
+      "median_gpt_ms": 8839.3,
+      "recorded_frames": 3815,
+      "prediction_chunks": 43,
+      "operator_success_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C07",
+        "C08"
+      ],
+      "operator_failure_ids": [
+        "C06"
+      ],
+      "release_target_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C07",
+        "C08"
+      ],
+      "release_other_ids": [],
+      "no_transfer_ids": [
+        "C06"
+      ],
+      "stable_inside_ids": [
+        "C01",
+        "C02",
+        "C04",
+        "C05",
+        "C07",
+        "C08"
+      ],
+      "by_target": {
+        "blue": {
+          "placed": 4,
+          "layouts": 4
+        },
+        "orange": {
+          "placed": 3,
+          "layouts": 4
+        }
+      }
+    },
+    "smol": {
+      "placed": 3,
+      "layouts": 8,
+      "placement_pct": 37.5,
+      "gpt_correct": 8,
+      "rule_correct": 3,
+      "median_gpt_ms": 6877.25,
+      "recorded_frames": 4567,
+      "prediction_chunks": 95,
+      "operator_success_ids": [
+        "C01",
+        "C05",
+        "C08"
+      ],
+      "operator_failure_ids": [
+        "C02",
+        "C03",
+        "C04",
+        "C06",
+        "C07"
+      ],
+      "release_target_ids": [
+        "C01",
+        "C05",
+        "C08"
+      ],
+      "release_other_ids": [
+        "C06"
+      ],
+      "no_transfer_ids": [
+        "C02",
+        "C03",
+        "C04",
+        "C07"
+      ],
+      "stable_inside_ids": [
+        "C08"
+      ],
+      "by_target": {
+        "blue": {
+          "placed": 3,
+          "layouts": 4
+        },
+        "orange": {
+          "placed": 0,
+          "layouts": 4
+        }
+      }
+    }
+  },
+  "v5": {
+    "ACT": {
+      "trials": 8,
+      "first_choice_correct": 2,
+      "first_choice_unclear": 1,
+      "placed": 2,
+      "placed_ids": [
+        "C04",
+        "C08"
+      ],
+      "by_target": {
+        "blue": {
+          "trials": 4,
+          "placed": 2
+        },
+        "orange": {
+          "trials": 4,
+          "placed": 0
+        }
+      }
+    },
+    "SmolVLA": {
+      "trials": 8,
+      "first_choice_correct": 4,
+      "first_choice_unclear": 0,
+      "placed": 3,
+      "placed_ids": [
+        "C05",
+        "C06",
+        "C08"
+      ],
+      "by_target": {
+        "blue": {
+          "trials": 4,
+          "placed": 2
+        },
+        "orange": {
+          "trials": 4,
+          "placed": 1
+        }
+      }
+    }
+  }
+}

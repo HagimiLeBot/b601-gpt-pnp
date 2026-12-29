@@ -1,0 +1,106 @@
+{
+  "geometry": {
+    "row": "lower",
+    "center_spacing_mm": 95,
+    "orange_edge_mm": 30,
+    "angle_deg": 0
+  },
+  "trials": [
+    {
+      "trial": "C01",
+      "pair": "A",
+      "condition": "D3",
+      "reference_id": 38,
+      "left": "orange",
+      "right": "blue",
+      "target": "blue",
+      "category": "direct",
+      "command_zh": "这回要蓝色积木，帮我把它放到中央那个大虚线框里面。",
+      "translation_en": "This time, put the blue cube in the large dashed box in the center."
+    },
+    {
+      "trial": "C02",
+      "pair": "A",
+      "condition": "D4",
+      "reference_id": 42,
+      "left": "orange",
+      "right": "blue",
+      "target": "orange",
+      "category": "negation",
+      "command_zh": "蓝色的别动，把剩下的那一块夹到中央的大虚线框里。",
+      "translation_en": "Leave the blue cube alone. Put the other one in the large dashed center box."
+    },
+    {
+      "trial": "C03",
+      "pair": "B",
+      "condition": "D2",
+      "reference_id": 41,
+      "left": "blue",
+      "right": "orange",
+      "target": "orange",
+      "category": "side",
+      "command_zh": "从画面左侧数第二块，夹起来放进中央大虚线框里。",
+      "translation_en": "Pick the second cube from the left and put it in the large dashed center box."
+    },
+    {
+      "trial": "C04",
+      "pair": "B",
+      "condition": "D1",
+      "reference_id": 37,
+      "left": "blue",
+      "right": "orange",
+      "target": "blue",
+      "category": "correction",
+      "command_zh": "抓橙块，哦不，抓蓝块才对。把它放进中央的大虚线框。",
+      "translation_en": "Pick orange. No, blue. Put it in the large dashed box in the center."
+    },
+    {
+      "trial": "C05",
+      "pair": "C",
+      "condition": "D1",
+      "reference_id": 37,
+      "left": "blue",
+      "right": "orange",
+      "target": "blue",
+      "category": "side",
+      "command_zh": "看俯视图，下排左边的方块请放到中间的大虚线框里。",
+      "translation_en": "In the overhead view, put the lower left cube in the large dashed center box."
+    },
+    {
+      "trial": "C06",
+      "pair": "C",
+      "condition": "D2",
+      "reference_id": 41,
+      "left": "blue",
+      "right": "orange",
+      "target": "orange",
+      "category": "correction",
+      "command_zh": "把蓝块放到中央的大虚线框里……改一下，换成橙块，位置不变。",
+      "translation_en": "Put blue in the large dashed center box. Change that to orange. Same destination."
+    },
+    {
+      "trial": "C07",
+      "pair": "D",
+      "condition": "D4",
+      "reference_id": 42,
+      "left": "orange",
+      "right": "blue",
+      "target": "orange",
+      "category": "direct",
+      "command_zh": "麻烦把橙色的方块夹起来，送到垫子中央的大虚线框内。",
+      "translation_en": "Please put the orange cube in the large dashed box in the center of the mat."
+    },
+    {
+      "trial": "C08",
+      "pair": "D",
+      "condition": "D3",
+      "reference_id": 38,
+      "left": "orange",
+      "right": "blue",
+      "target": "blue",
+      "category": "negation",
+      "command_zh": "不要拿橙色那块，另一块帮我放到中间的大虚线框里面。",
+      "translation_en": "Leave orange alone. Put the other cube in the large dashed center box."
+    }
+  ]
+}

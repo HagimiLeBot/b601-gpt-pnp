@@ -1,0 +1,98 @@
+[
+  {
+    "ordinal": 1,
+    "sheet_code": "D3",
+    "colors": [
+      "orange",
+      "blue"
+    ],
+    "target": "blue",
+    "category": "direct",
+    "instruction": "这回要蓝色积木，帮我把它放到中央那个大虚线框里面。",
+    "instruction_en": "Please pick up the blue block this time and put it in the large dashed rectangle in the center."
+  },
+  {
+    "ordinal": 2,
+    "sheet_code": "D4",
+    "colors": [
+      "orange",
+      "blue"
+    ],
+    "target": "orange",
+    "category": "negation",
+    "instruction": "蓝色的别动，把剩下的那一块夹到中央的大虚线框里。",
+    "instruction_en": "Leave the blue one alone. Put the other block in the large dashed rectangle in the center."
+  },
+  {
+    "ordinal": 3,
+    "sheet_code": "D2",
+    "colors": [
+      "blue",
+      "orange"
+    ],
+    "target": "orange",
+    "category": "side",
+    "instruction": "从画面左侧数第二块，夹起来放进中央大虚线框里。",
+    "instruction_en": "Count from the left of the image. Pick the second block and place it in the large dashed rectangle in the center."
+  },
+  {
+    "ordinal": 4,
+    "sheet_code": "D1",
+    "colors": [
+      "blue",
+      "orange"
+    ],
+    "target": "blue",
+    "category": "correction",
+    "instruction": "抓橙块，哦不，抓蓝块才对。把它放进中央的大虚线框。",
+    "instruction_en": "Pick up the orange block. Actually, I meant the blue one. Put it in the large dashed rectangle in the center."
+  },
+  {
+    "ordinal": 5,
+    "sheet_code": "D1",
+    "colors": [
+      "blue",
+      "orange"
+    ],
+    "target": "blue",
+    "category": "side",
+    "instruction": "看俯视图，下排左边的方块请放到中间的大虚线框里。",
+    "instruction_en": "In the overhead view, put the left block in the bottom row in the large dashed rectangle in the center."
+  },
+  {
+    "ordinal": 6,
+    "sheet_code": "D2",
+    "colors": [
+      "blue",
+      "orange"
+    ],
+    "target": "orange",
+    "category": "correction",
+    "instruction": "把蓝块放到中央的大虚线框里……改一下，换成橙块，位置不变。",
+    "instruction_en": "Put the blue block in the large dashed rectangle in the center. Change that to the orange block. Same destination."
+  },
+  {
+    "ordinal": 7,
+    "sheet_code": "D4",
+    "colors": [
+      "orange",
+      "blue"
+    ],
+    "target": "orange",
+    "category": "direct",
+    "instruction": "麻烦把橙色的方块夹起来，送到垫子中央的大虚线框内。",
+    "instruction_en": "Please move the orange block into the large dashed rectangle in the center of the mat."
+  },
+  {
+    "ordinal": 8,
+    "sheet_code": "D3",
+    "colors": [
+      "orange",
+      "blue"
+    ],
+    "target": "blue",
+    "category": "negation",
+    "instruction": "不要拿橙色那块，另一块帮我放到中间的大虚线框里面。",
+    "instruction_en": "Do not pick the orange block. Put the other one in the large dashed rectangle in the center."
+  }
+]

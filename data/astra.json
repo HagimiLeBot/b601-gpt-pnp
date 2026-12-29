@@ -1,0 +1,213 @@
+{
+  "scope": "Text selection only. Independent CLI requests. No camera, action, or outcome was supplied.",
+  "rows": [
+    {
+      "id": "C01",
+      "prompt": "v1",
+      "model_requested": "gpt-6.3-astra",
+      "prompt_sha256": "51f7c22862f98ce84d94aa1f45e3009c8f8b3c86ac2529246e46c9dd23ac2bed",
+      "order": [
+        "orange",
+        "blue"
+      ],
+      "instruction": "这回要蓝色积木，帮我把它放到中央那个大虚线框里面。",
+      "decision": "pick_blue",
+      "latency_ms": 7307.0
+    },
+    {
+      "id": "C02",
+      "prompt": "v1",
+      "model_requested": "gpt-6.3-astra",
+      "prompt_sha256": "51f7c22862f98ce84d94aa1f45e3009c8f8b3c86ac2529246e46c9dd23ac2bed",
+      "order": [
+        "orange",
+        "blue"
+      ],
+      "instruction": "蓝色的别动，把剩下的那一块夹到中央的大虚线框里。",
+      "decision": "pick_orange",
+      "latency_ms": 7001.0
+    },
+    {
+      "id": "C03",
+      "prompt": "v1",
+      "model_requested": "gpt-6.3-astra",
+      "prompt_sha256": "51f7c22862f98ce84d94aa1f45e3009c8f8b3c86ac2529246e46c9dd23ac2bed",
+      "order": [
+        "blue",
+        "orange"
+      ],
+      "instruction": "从画面左侧数第二块，夹起来放进中央大虚线框里。",
+      "decision": "pick_orange",
+      "latency_ms": 7248.9
+    },
+    {
+      "id": "C04",
+      "prompt": "v1",
+      "model_requested": "gpt-6.3-astra",
+      "prompt_sha256": "51f7c22862f98ce84d94aa1f45e3009c8f8b3c86ac2529246e46c9dd23ac2bed",
+      "order": [
+        "blue",
+        "orange"
+      ],
+      "instruction": "抓橙块，哦不，抓蓝块才对。把它放进中央的大虚线框。",
+      "decision": "pick_blue",
+      "latency_ms": 7284.9
+    },
+    {
+      "id": "C05",
+      "prompt": "v1",
+      "model_requested": "gpt-6.3-astra",
+      "prompt_sha256": "51f7c22862f98ce84d94aa1f45e3009c8f8b3c86ac2529246e46c9dd23ac2bed",
+      "order": [
+        "blue",
+        "orange"
+      ],
+      "instruction": "看俯视图，下排左边的方块请放到中间的大虚线框里。",
+      "decision": "pick_blue",
+      "latency_ms": 7723.5
+    },
+    {
+      "id": "C06",
+      "prompt": "v1",
+      "model_requested": "gpt-6.3-astra",
+      "prompt_sha256": "51f7c22862f98ce84d94aa1f45e3009c8f8b3c86ac2529246e46c9dd23ac2bed",
+      "order": [
+        "blue",
+        "orange"
+      ],
+      "instruction": "把蓝块放到中央的大虚线框里……改一下，换成橙块，位置不变。",
+      "decision": "pick_orange",
+      "latency_ms": 7302.7
+    },
+    {
+      "id": "C07",
+      "prompt": "v1",
+      "model_requested": "gpt-6.3-astra",
+      "prompt_sha256": "51f7c22862f98ce84d94aa1f45e3009c8f8b3c86ac2529246e46c9dd23ac2bed",
+      "order": [
+        "orange",
+        "blue"
+      ],
+      "instruction": "麻烦把橙色的方块夹起来，送到垫子中央的大虚线框内。",
+      "decision": "pick_orange",
+      "latency_ms": 7229.4
+    },
+    {
+      "id": "C08",
+      "prompt": "v1",
+      "model_requested": "gpt-6.3-astra",
+      "prompt_sha256": "51f7c22862f98ce84d94aa1f45e3009c8f8b3c86ac2529246e46c9dd23ac2bed",
+      "order": [
+        "orange",
+        "blue"
+      ],
+      "instruction": "不要拿橙色那块，另一块帮我放到中间的大虚线框里面。",
+      "decision": "pick_blue",
+      "latency_ms": 7668.3
+    },
+    {
+      "id": "C01",
+      "prompt": "v2",
+      "model_requested": "gpt-6.3-astra",
+      "prompt_sha256": "4c03c5e8f6d545cc964b1e27c5d5e1a23cfb627eff99a1e33246a555b06c3da9",
+      "order": [
+        "orange",
+        "blue"
+      ],
+      "instruction": "这回要蓝色积木，帮我把它放到中央那个大虚线框里面。",
+      "decision": "pick_blue",
+      "latency_ms": 7846.0
+    },
+    {
+      "id": "C02",
+      "prompt": "v2",
+      "model_requested": "gpt-6.3-astra",
+      "prompt_sha256": "4c03c5e8f6d545cc964b1e27c5d5e1a23cfb627eff99a1e33246a555b06c3da9",
+      "order": [
+        "orange",
+        "blue"
+      ],
+      "instruction": "蓝色的别动，把剩下的那一块夹到中央的大虚线框里。",
+      "decision": "pick_orange",
+      "latency_ms": 7964.9
+    },
+    {
+      "id": "C03",
+      "prompt": "v2",
+      "model_requested": "gpt-6.3-astra",
+      "prompt_sha256": "4c03c5e8f6d545cc964b1e27c5d5e1a23cfb627eff99a1e33246a555b06c3da9",
+      "order": [
+        "blue",
+        "orange"
+      ],
+      "instruction": "从画面左侧数第二块，夹起来放进中央大虚线框里。",
+      "decision": "pick_orange",
+      "latency_ms": 7086.7
+    },
+    {
+      "id": "C04",
+      "prompt": "v2",
+      "model_requested": "gpt-6.3-astra",
+      "prompt_sha256": "4c03c5e8f6d545cc964b1e27c5d5e1a23cfb627eff99a1e33246a555b06c3da9",
+      "order": [
+        "blue",
+        "orange"
+      ],
+      "instruction": "抓橙块，哦不，抓蓝块才对。把它放进中央的大虚线框。",
+      "decision": "pick_blue",
+      "latency_ms": 7009.7
+    },
+    {
+      "id": "C05",
+      "prompt": "v2",
+      "model_requested": "gpt-6.3-astra",
+      "prompt_sha256": "4c03c5e8f6d545cc964b1e27c5d5e1a23cfb627eff99a1e33246a555b06c3da9",
+      "order": [
+        "blue",
+        "orange"
+      ],
+      "instruction": "看俯视图，下排左边的方块请放到中间的大虚线框里。",
+      "decision": "pick_blue",
+      "latency_ms": 8036.6
+    },
+    {
+      "id": "C06",
+      "prompt": "v2",
+      "model_requested": "gpt-6.3-astra",
+      "prompt_sha256": "4c03c5e8f6d545cc964b1e27c5d5e1a23cfb627eff99a1e33246a555b06c3da9",
+      "order": [
+        "blue",
+        "orange"
+      ],
+      "instruction": "把蓝块放到中央的大虚线框里……改一下，换成橙块，位置不变。",
+      "decision": "pick_orange",
+      "latency_ms": 8101.4
+    },
+    {
+      "id": "C07",
+      "prompt": "v2",
+      "model_requested": "gpt-6.3-astra",
+      "prompt_sha256": "4c03c5e8f6d545cc964b1e27c5d5e1a23cfb627eff99a1e33246a555b06c3da9",
+      "order": [
+        "orange",
+        "blue"
+      ],
+      "instruction": "麻烦把橙色的方块夹起来，送到垫子中央的大虚线框内。",
+      "decision": "pick_orange",
+      "latency_ms": 7842.8
+    },
+    {
+      "id": "C08",
+      "prompt": "v2",
+      "model_requested": "gpt-6.3-astra",
+      "prompt_sha256": "4c03c5e8f6d545cc964b1e27c5d5e1a23cfb627eff99a1e33246a555b06c3da9",
+      "order": [
+        "orange",
+        "blue"
+      ],
+      "instruction": "不要拿橙色那块，另一块帮我放到中间的大虚线框里面。",
+      "decision": "pick_blue",
+      "latency_ms": 7011.0
+    }
+  ]
+}

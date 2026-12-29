@@ -1,0 +1,119 @@
+{
+  "scope": "one_selected_final_record_per_policy_and_layout",
+  "metric": "successful_pick_and_place",
+  "source": "operator_confirmed",
+  "rows": [
+    {
+      "policy": "ACT",
+      "case_id": "C01",
+      "target": "blue",
+      "source_sha256": "9a67a18ffd18f2b4395738d482597402175fcc6506bb2ae7ddafa0d7c3a84ab4",
+      "review": "success"
+    },
+    {
+      "policy": "ACT",
+      "case_id": "C02",
+      "target": "orange",
+      "source_sha256": "7d3e0e6ae8b3fbb3dcc00444259aa8d19d145dfe2f2b901c22c4ffa0e79a3975",
+      "review": "success"
+    },
+    {
+      "policy": "ACT",
+      "case_id": "C03",
+      "target": "orange",
+      "source_sha256": "9abc85411265d940682fa0a19a90d1686647d171f5857c7a51e751cc34ea23c3",
+      "review": "success"
+    },
+    {
+      "policy": "ACT",
+      "case_id": "C04",
+      "target": "blue",
+      "source_sha256": "b6a41da3a20fe271f45a74bcdd6f57b008ee1920032d54529ddfaf51757cb208",
+      "review": "success"
+    },
+    {
+      "policy": "ACT",
+      "case_id": "C05",
+      "target": "blue",
+      "source_sha256": "2702aed6210c47b416744f9abbe3761b3e631a8caf60598bba34cb55b72b855b",
+      "review": "success"
+    },
+    {
+      "policy": "ACT",
+      "case_id": "C06",
+      "target": "orange",
+      "source_sha256": "c73dd24078e17a246e325bf38ce31eda84a47e870b449ef5577506238ebc617f",
+      "review": "failure"
+    },
+    {
+      "policy": "ACT",
+      "case_id": "C07",
+      "target": "orange",
+      "source_sha256": "ffa0e90c1950ff6d750b38234928e54857991d81b45c096b5ef6f21b66134707",
+      "review": "success"
+    },
+    {
+      "policy": "ACT",
+      "case_id": "C08",
+      "target": "blue",
+      "source_sha256": "0b3c211c2b5707394038da3e9a6530d37b569b24293bb2279e99e97b8c5915be",
+      "review": "success"
+    },
+    {
+      "policy": "SmolVLA",
+      "case_id": "C01",
+      "target": "blue",
+      "source_sha256": "85e1c5badab41473a7277be63d3dbde8b837083dd9eab9f8fcfa9b942edd3383",
+      "review": "success"
+    },
+    {
+      "policy": "SmolVLA",
+      "case_id": "C02",
+      "target": "orange",
+      "source_sha256": "79e831415c7f1097c0b62b45da693813a0f861fa7bb3e809c20c332e097b542d",
+      "review": "failure"
+    },
+    {
+      "policy": "SmolVLA",
+      "case_id": "C03",
+      "target": "orange",
+      "source_sha256": "42329dc007331c2302c6fc1972e67fef3bb86f555962cbdfd6633b5af365922e",
+      "review": "failure"
+    },
+    {
+      "policy": "SmolVLA",
+      "case_id": "C04",
+      "target": "blue",
+      "source_sha256": "55d7f1b5794a6ed4ced7d6c17436f1d0cdd69550c0fd62bbb61e843431c91ae3",
+      "review": "failure"
+    },
+    {
+      "policy": "SmolVLA",
+      "case_id": "C05",
+      "target": "blue",
+      "source_sha256": "6077376cd8a737b02fb8b80d1acbb1f3f7406d3a599af4051a14071fa41ac105",
+      "review": "success"
+    },
+    {
+      "policy": "SmolVLA",
+      "case_id": "C06",
+      "target": "orange",
+      "source_sha256": "2e7f1b7f3fbe894f05fae20e8de0b9d436c2e00e67185b9ab196898ca231ca57",
+      "review": "failure"
+    },
+    {
+      "policy": "SmolVLA",
+      "case_id": "C07",
+      "target": "orange",
+      "source_sha256": "2616f60818746daca388c3e19bdc78a9b18dbace6f4d54cdc4ad11f1e3e6bdd9",
+      "review": "failure"
+    },
+    {
+      "policy": "SmolVLA",
+      "case_id": "C08",
+      "target": "blue",
+      "source_sha256": "39c8acc94f58327c311b81ca1edcb539d95473d32f478f25bc53805263eb15a4",
+      "review": "success"
+    }
+  ]
+}
