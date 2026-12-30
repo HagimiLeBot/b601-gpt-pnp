@@ -62,7 +62,7 @@ def logs(folder, rows, lang):
             headers = [
                 "轮次", "配对", "摆位编号", "参考编号", "左侧", "右侧", "计分目标", "目标侧", "类型",
                 "原始中文口令", "英文译义", "所在行", "角度（度）", "中心距（毫米）", "橙块边长（毫米）",
-                "策略", "选色模型", "提示配置", "批次编号", "日期", "规则选色", "GPT选色", "执行状态",
+                "策略", "选色模型", "提示配置", "批次编号", "日期", "规则选色", "S2选色", "执行状态",
                 "首次尝试颜色", "目标已夹起", "最终放妥", "回零后照片", "拍照前移块", "现场干预", "记录编号", "备注"
             ]
             if len(headers) != len(writer.fieldnames):
@@ -164,7 +164,7 @@ class Sheet:
 
     def head(self, page, title, subtitle):
         self.rect(0, 0, W, 4, TEAL)
-        self.text(LEFT, 27, "GPT", 18.3, TEAL, True)
+        self.text(LEFT, 27, "RUA", 18.3, TEAL, True)
         self.line(LEFT+52, 16, LEFT+52, 37, RULE, 1)
         self.text(LEFT+63, 27, title, 17.5, NAVY, True, SPAN-314)
         self.text(RIGHT, 18, f"B601-DM    /    {page:02d}  /  02", 9.5, MUTED, True, align="right")
@@ -223,9 +223,9 @@ class Sheet:
                     "每个策略单独记录。按俯视画面左右摆放，下排两块中心相距 95 mm，均为 0°，上排留空。按第 2 页原始口令逐轮提交。"))
         cols = [39, 33, 35, 61, 61, 86, 52, 52, 56, 43, 51, 54]
         cols.append(SPAN-sum(cols))
-        labels = t(["Trial", "Pair", "Code", "Lower left", "Lower right", "Target", "GPT", "Rule",
+        labels = t(["Trial", "Pair", "Code", "Lower left", "Lower right", "Target", "S2", "Rule",
                     "First try", "Lift", "Placed", "Photo", "Notes"],
-                   ["轮次", "配对", "条件", "左下框", "右下框", "计分目标", "GPT", "规则",
+                   ["轮次", "配对", "条件", "左下框", "右下框", "计分目标", "S2", "规则",
                     "首抓颜色", "夹起", "放妥", "照片", "备注"])
         self.table(67, cols, labels, 8, 37.25, 25, True)
         for i, r in enumerate(rows):
@@ -251,7 +251,7 @@ class Sheet:
             (t("Selector", "选色模型"), t("Model ______________    Prompt ID ______", "型号 __________________     提示配置 _____________")),
             (t("First try", "首次尝试"), t("Mark B, O, ? if unclear or - for no attempt.", "填蓝、橙、不明或未尝试。换目标也保留首次选择。"))], TEAL)
         self.panel(LEFT + tw + 13, 400, tw, t("Results by layout ID", "按摆位编号汇总"), [
-            (t("Correct", "选色正确"), t("GPT ____ / 8                Rule ____ / 8", "GPT ____ / 8                 规则 ____ / 8")),
+            (t("Correct", "选色正确"), t("S2 ____ / 8                Rule ____ / 8", "S2 ____ / 8                 规则 ____ / 8")),
             (t("Run status", "启动情况"), t("Started ____     Blocked ____     Startup faults ____", "已执行 ____      已拦截 ____      启动故障 ____")),
             (t("Placed", "自主放妥"), t("Blue ____ / 4      Orange ____ / 4      Total ____ / 8", "蓝块 ____ / 4      橙块 ____ / 4       合计 ____ / 8")),
             (t("Photo", "回零照片"), t("I inside    O outside    M moved early    ? unclear", "填框内、框外、已移块或不明。未拍填横线。"))], NAVY)
@@ -299,7 +299,7 @@ class Sheet:
     def phrases(self, rows):
         t = self.t
         desc = t("Submit the Chinese text and observed color order only. English is a reading aid. Keep trial IDs, targets and answers out of both selectors.",
-                 "两种方法只接收原始口令和实拍识别的左右色序。不要把轮次、摆位编号或答案传给模型。规则仅作对照，只有 GPT 选色通过复核并经现场确认后才可执行。")
+                 "两种方法只接收原始口令和实拍识别的左右色序。不要把轮次、摆位编号或答案传给模型。规则仅作对照，只有 S2 选色通过复核并经现场确认后才可执行。")
         if self.translations_only:
             desc = "English translations only. Submit command_zh from the CSV and the observed color order. Keep IDs, targets and answers out of both selectors."
         self.head(2, t("Commands, layouts and scoring", "口令、摆位与分项统计"), desc)
@@ -330,8 +330,8 @@ class Sheet:
                   9.7, MUTED, width=SPAN-130)
         cols = [98, 193, 121, 121, 119]
         cols.append(SPAN-sum(cols))
-        labels = t(["Target", "Layout IDs", "GPT correct", "Rule correct", "Target lifted", "Target placed"],
-                   ["计分目标", "摆位编号", "GPT 选对", "规则选对", "夹起目标", "自主放妥"])
+        labels = t(["Target", "Layout IDs", "S2 correct", "Rule correct", "Target lifted", "Target placed"],
+                   ["计分目标", "摆位编号", "S2 选对", "规则选对", "夹起目标", "自主放妥"])
         self.table(404, cols, labels, 3, 27, 22)
         for i, color in enumerate(("blue", "orange", None)):
             ids = [r["trial"] for r in rows if color is None or r["target"] == color]
@@ -350,8 +350,8 @@ class Sheet:
                                  "橙块边长 30 mm，蓝块边长另行核对。两块均按 0° 放置，边缘与垫子边缘平行。下排中心距 95 mm。")),
           (t("Pairs", "配对"), t("Restore the same layout before the second trial in each pair. Switch the requested target. Record the first attempt even if the arm changes cubes.",
                                 "每对两轮，恢复相同摆位后改选另一块。中途换抓也要保留第一次尝试的颜色。"))],
-          (t("Decision", "选色复核"), t("The rule is only a comparison. If the scene check fails or GPT selects the wrong cube, mark the trial blocked. Each run needs local confirmation.",
-                                    "规则仅作对照。摆位复核未通过或 GPT 选错时，记录为拦截。每次执行前均须现场确认。")))
+          (t("Decision", "选色复核"), t("The rule is only a comparison. If the scene check fails or S2 selects the wrong cube, mark the trial blocked. Each run needs local confirmation.",
+                                    "规则仅作对照。摆位复核未通过或 S2 选错时，记录为拦截。每次执行前均须现场确认。")))
         self.c.showPage()
 
     def write(self, rows):

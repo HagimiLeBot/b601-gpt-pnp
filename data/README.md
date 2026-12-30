@@ -1,10 +1,10 @@
 # Results by layout
 
-[Download the layout results](final_results.csv) · [Evaluation report](../reports/GPT_Guided_Selective_Pick_and_Place_ACT_SmolVLA.pdf)
+[Download the layout results](final_results.csv) · [Evaluation report](../reports/RUA_Selective_Pick_and_Place_ACT_SmolVLA.pdf)
 
 These are **selected final executions**, one per policy and layout ID. The operator selected records after seeing the outcomes. The rates describe the eight layout IDs for each policy. They do not measure first-attempt or all-attempts success. The [results table](final_results.csv) lists the chosen outcomes beside the V5 comparison.
 
-| ID | Target | GPT choice | ACT V3 | SmolVLA V3 |
+| ID | Target | S2 choice | ACT V3 | SmolVLA V3 |
 |---|---|---|---|---|
 | C01 | Right blue | Blue | Success | Success |
 | C02 | Left orange | Orange | Success | Failure |
@@ -16,7 +16,7 @@ These are **selected final executions**, one per policy and layout ID. The opera
 | C08 | Right blue | Blue | Success | Success |
 | **Total** | **8 layouts** | **8/8** | **7/8 (87.5%)** | **3/8 (37.5%)** |
 
-Both policy groups had the same target choices. GPT selected 8/8 colors correctly on these records. The phrase rules scored 3/8. Each group covers four order–target combinations twice. The execution set includes only requests that passed the target check and reached the policy. These eight texts do not estimate the selector’s accuracy on arbitrary requests.
+Both policy groups had the same target choices. S2 selected 8/8 colors correctly on these records. The phrase rules scored 3/8. Each group covers four order–target combinations twice. The execution set includes only requests that passed the target check and reached the policy. These eight texts do not estimate the selector’s accuracy on arbitrary requests.
 
 ## Reproduce the results
 
@@ -55,4 +55,4 @@ The [inference guide](../tools/README.md) covers optional live text requests and
 
 **Source records.** In the execution data, `source_sha256` and `status_sha256` identify the source request and status record. In the chunk data, `source_sha256` and `policy_sha256` identify the raw and policy-input RGB arrays. The release omits device identifiers, private paths, continuous video and actuator command streams.
 
-**V5 comparison.** Each historical policy used eight two-cube demonstrations and 5,000 additional updates. Its first physical choice is distinct from a text selection. The unclear ACT C08 first choice remains in the denominator. SmolVLA C08 retained its V5 placement verdict despite about 1.83 seconds of continuous final visibility. The V5 placement counts were ACT 2/8 and SmolVLA 3/8. The systems differed in training, visual processing and stopping, so these comparisons cannot isolate a causal effect of GPT.
+**V5 comparison.** Each historical policy used eight two-cube demonstrations and 5,000 additional updates. Its first physical choice is distinct from a text selection. The unclear ACT C08 first choice remains in the denominator. SmolVLA C08 retained its V5 placement verdict despite about 1.83 seconds of continuous final visibility. The V5 placement counts were ACT 2/8 and SmolVLA 3/8. The systems differed in training, visual processing and stopping, so these comparisons cannot isolate the effect of the S2 selector.

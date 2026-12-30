@@ -1,6 +1,6 @@
 # How a color choice changes a frozen policy
 
-A policy trained on a single blue cube needs a way to tell which object matters in a two-cube image. In this experiment the language model made one discrete selection. Local code then changed the input **seen by the next policy prediction**. The action queue explains why a correct selection can still end in a wrong grasp.
+A policy trained on a single blue cube needs a way to tell which object matters in a two-cube image. The Robot-Use Agent (RUA) selects a target color once at the start of each transfer (S2). Local code then changes the input **seen by the next policy prediction**. The action queue explains why a correct selection can still end in a wrong grasp.
 
 ## Reproduce the intervention
 
@@ -14,7 +14,7 @@ python3 -B examples/replay_gate.py
 python3 -B -m unittest discover -s tests -v
 ```
 
-Compare [the unmodified C06 start frame](../examples/frames/C06.png) with the two generated images. The raw order is blue on the left and orange on the right. The speaker changes the instruction from blue to orange. With the archived GPT choice, the left cube is hidden and the **right** cube appears blue to the policy. The counterfactual keeps the left cube. Each command writes a new PNG and refuses to overwrite an existing file.
+Compare [the unmodified C06 start frame](../examples/frames/C06.png) with the two generated images. The raw order is blue on the left and orange on the right. The speaker changes the instruction from blue to orange. With the recorded S2 choice, the left cube is hidden and the **right** cube appears blue to the policy. The counterfactual keeps the left cube. Each command writes a new PNG and refuses to overwrite an existing file.
 
 The [eight source images](../examples/frames/) are pre-rollout overhead snapshots from the executed SmolVLA trials. Each image corresponds to the selected record for that layout ID. A snapshot and the first inference observation can be milliseconds apart. Their pixel hashes need not match. The replay illustrates the transformation on these real snapshots, without claiming to regenerate the trained model's actions.
 

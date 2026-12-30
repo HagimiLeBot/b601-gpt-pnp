@@ -1,6 +1,6 @@
 # Optional replay with local V3 checkpoints
 
-[project_policy.py](project_policy.py) answers a narrow question. On the same starting scene, does switching the selected cube move the first predicted action chunk toward the other side? It runs policy inference from local files, without GPT calls, camera access or a robot driver. The output is a small JSON file of dimensionless direction scores.
+[project_policy.py](project_policy.py) answers a narrow question. On the same starting scene, does switching the selected cube move the first predicted action chunk toward the other side? It runs policy inference from local files, without calling the S2 language model, accessing a camera or connecting to a robot driver. The output is a small JSON file of dimensionless direction scores.
 
 For a CPU-only check of the archived scores, run `python3 -B -m b601_gpt_pnp.ablation` from the repository root. The rest of this guide covers *new* predictions. The paired replay needs a CUDA device and the original policy checkpoints. Checkpoints, model caches and hardware software are not bundled.
 

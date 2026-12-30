@@ -21,14 +21,14 @@ Use camera-left and camera-right in the overhead view. Leave the upper two sites
 
 For every trial, reset the cubes to their marked sites. Each pair uses the same layout twice and changes the target. D1 to D4 are V5 **sheet** codes. The separate reference IDs map back to the older geometry records, respectively 37, 41, 38 and 42.
 
-Supply only the verbatim Chinese command and observed colors in left-to-right order to the two selectors. The English translations are for readers. Never use the planned arrangement as a substitute for observation, or expose the ID, target or answer key to either selector. GPT proposes the color. The rule is an independent comparison and never controls the arm. If GPT cannot select the expected cube or the scene fails revalidation, record a block. Any robot motion requires the on-site operator's confirmation and a clear work area.
+Supply only the verbatim Chinese command and observed colors in left-to-right order to the two selectors. The English translations are for readers. Never use the planned arrangement as a substitute for observation, or expose the ID, target or answer key to either selector. The agent’s S2 selector proposes the color. The rule is an independent comparison and never controls the arm. If S2 cannot select the expected cube or the scene fails revalidation, record a block. Any robot motion requires the on-site operator's confirmation and a clear work area.
 
 ## Score each layout
 
 | Field | Entry |
 |---|---|
 | Policy and selector | Record the checkpoint, selector model identifier and prompt revision from the actual launch configuration. |
-| GPT and rule | Record the decision from each method, including abstention or timeout. Never substitute the correct answer. |
+| S2 and rule | Record the decision from each method, including abstention or timeout. Never substitute the correct answer. |
 | Run status | Record execution, block, startup fault, cancellation or interruption. Preserve the reason. |
 | First try | B for blue, O for orange, ? for unclear, or a dash for no attempt. Even a missed grasp counts as an attempt. Keep the first choice when the arm later changes cubes. |
 | Lift | Y if the target leaves the mat, N if it does not, or ? if unclear. |
@@ -40,7 +40,7 @@ Wait for the arm to return home, stop and finish capturing the post-home sequenc
 
 ## Summarize one policy
 
-Count correct GPT decisions, correct rule decisions, target lifts and autonomous placements separately. Each measure covers eight IDs. Use C01, C04, C05 and C08 for the four blue targets and C02, C03, C06 and C07 for the four orange targets. The two color totals must add to the overall count. A block or a missing observation should retain its status. Flag unresolved outcomes before reporting a final score.
+Count correct S2 decisions, correct rule decisions, target lifts and autonomous placements separately. Each measure covers eight IDs. Use C01, C04, C05 and C08 for the four blue targets and C02, C03, C06 and C07 for the four orange targets. The two color totals must add to the overall count. A block or a missing observation should retain its status. Flag unresolved outcomes before reporting a final score.
 
 ## Rebuild offline
 
